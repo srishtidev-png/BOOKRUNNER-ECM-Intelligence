@@ -1,0 +1,17 @@
+.git
+.runtime
+.venv
+.qa
+**/.env
+**/.env.*
+.streamlit/secrets.toml
+**/*.pem
+**/*.key
+**/*.pfx
+**/*.p12
+**/*.db
+**/credentials.json
+market_private
+*.sqlite*
+deliverables
+__pycache__

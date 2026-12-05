@@ -1,0 +1,23 @@
+metric,value,unit,period,source,section
+offer_price,51,USD/ADS,2023-09-13,ARM_PRICING,Pricing announcement
+base_ads,95500000,ADS,2023-09-13,ARM_PRICING,Pricing announcement
+ads_ratio,1,ordinary/ADS,2023-09-13,ARM_PRICING,Pricing announcement
+shoe_max,7000000,ADS,2023-09-13,ARM_PRICING,Pricing announcement
+primary_ads,0,ADS,2023-09-13,ARM_424B4,Cover and Use of Proceeds
+spread_per_ads,1.02,USD/ADS,2023-09-13,ARM_424B4,Cover
+reported_base_gross,4870500000,USD,2023-09-13,ARM_424B4,Cover
+reported_base_fee,97410000,USD,2023-09-13,ARM_424B4,Cover
+reported_base_seller_net,4773090000,USD,2023-09-13,ARM_424B4,Cover (before other expenses)
+reported_issuer_proceeds,0,USD,2023-09-13,ARM_424B4,Use of Proceeds
+opening_shares,1025234000,ordinary,2023-09-13,ARM_424B4,The Offering
+award_shares,820856,ordinary,2023-09-13,ARM_424B4,The Offering
+reported_post_shares,1026054856,ordinary,2023-09-13,ARM_424B4,The Offering
+indicated_interest,735000000,USD,2023-09-13,ARM_424B4,Cover (non-binding maximum)
+fy23_revenue,2679000000,USD,2023-03-31,ARM_424B4,MD&A fiscal 2023 versus fiscal 2022
+fy22_revenue,2703000000,USD,2022-03-31,ARM_424B4,MD&A fiscal 2023 versus fiscal 2022
+china_exposure,0.24,fraction,2023-03-31,ARM_424B4,Risk Factors (Arm China customer concentration)
+cash_and_equivalents,1248000000,USD,2023-06-30,ARM_424B4,MD&A Liquidity and Capital Resources
+short_term_investments,801000000,USD,2023-06-30,ARM_424B4,MD&A Liquidity and Capital Resources
+shoe_exercised,7000000,ADS,2023-09-18,ARM_CLOSE,Closing announcement
+closed_ads,102500000,ADS,2023-09-18,ARM_CLOSE,Closing announcement
+reported_closed_gross,5227500000,USD,2023-09-18,ARM_20F,Item 14 Use of Proceeds
