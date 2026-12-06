@@ -65,7 +65,7 @@ python -m bookrunner artifacts
 
 The Excel model recalculates transaction, ownership, valuation and audit schedules when inputs change. The PDF and editable 15-slide PowerPoint use the 29 May 2024 disclosure cutoff. The dashboard uses a selectable cutoff. See [data architecture](docs/data.md) and [deployment](docs/deployment.md).
 
-Local Windows validation passed 18 automated tests and eight Arm financial reconciliation checks. Native Excel also reconciled all 20 prospectus records. The Windows and Ubuntu GitHub Actions workflow includes a Docker smoke job. Remote CI and Docker execution remain unverified. See the [pre-publication audit](docs/prepublication-audit.md).
+Local Windows validation passed 18 automated tests and eight Arm financial reconciliation checks. Native Excel also reconciled all 20 prospectus records. The release workflow passed the Windows and Ubuntu test jobs, dependency checks, and artifact generation. The Docker job built the image, started the container, and passed the Streamlit health check. [Release CI run](https://github.com/srishtidev-png/BOOKRUNNER-ECM-Intelligence/actions/runs/47528689019) · [Pre-publication audit](docs/prepublication-audit.md)
 
 ## Coverage
 
